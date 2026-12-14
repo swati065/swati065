@@ -57,11 +57,11 @@ Exploring the mathematical formulation and numerical study of the Circular Restr
 
 ## 🌱 Beyond Academics
 
-I enjoy painting, exploring creative art forms and participating in student-led technical and extracurricular activities.
+I enjoy writing poems, diary, painting, exploring creative art forms and participating in student-led technical and extracurricular activities.
 
 ---
 
-📫 **Connect with me:** [LinkedIn](YOUR-LINKEDIN-PROFILE-URL)
+📫 **Connect with me:** [www.linkedin.com/in/swati-patel-a67503387](www.linkedin.com/in/swati-patel-a67503387)
 
 
 
